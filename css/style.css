@@ -3,25 +3,75 @@
    Ordre : 1. variables · 2. bases · 3. blocs · 4. utilitaires
    ========================================================== */
 
-/* 1. Variables — valeurs reprises du guide de style Figma, nommées par rôle */
+/* 1. Variables — noms et valeurs repris des variables Figma */
 :root {
-  /* Palette */
-  --surface: #f3ecdf;          /* Fond/papier */
-  --surface-sombre: #0d0e12;   /* Fond/noir-ecran */
-  --texte: #191712;            /* Texte/texte */
-  --texte-secondaire: #5c574d; /* Texte/texte-secondaire */
-  --texte-clair: #ececea;      /* Fond/blanc-metal, texte sur fond sombre */
-  --bordure: #c7baa3;          /* Fond/sable-fonce */
-  --accent: #8a4322;           /* Accent/rouille-texte, réservé aux liens et boutons */
-  --signal: #c13a34;           /* Accent/rouge-signal, voyant VEILLE */
+  /* Couleurs · Fond */
+  --fond-papier: #f3ecdf;
+  --fond-papier-clair: #fbf7ef;
+  --fond-blanc: #ffffff;
+  --fond-blanc-metal: #ececea;
+  --fond-sable: #d8c7a6;
+  --fond-sable-fonce: #c7baa3;
+  --fond-noir-ecran: #0d0e12;
+  --fond-noir-surface: #17181d;
+  --fond-separateur-sombre: #292b30;
+
+  /* Couleurs · Texte */
+  --texte-texte: #191712;
+  --texte-texte-secondaire: #5c574d;
+  --texte-texte-discret: #6b665c;
+
+  /* Couleurs · Accent (rouille-texte : réservé aux liens et boutons) */
+  --accent-rouille-texte: #8a4322;
+  --accent-rouille: #b8592e;
+  --accent-rouge-signal: #c13a34;
+  --accent-rouge-profond: #a1302b;
+  --accent-rouge-clair: #ef6f66;
+  --accent-lien-clair: #e59a7a;
+  --accent-reflet: #ffd1b8;
+
+  /* Couleurs · Bordure */
+  --bordure-carte: #e2dbcf;
 
   /* Polices (fichiers woff2 à ajouter dans /fonts avec @font-face) */
   --police-titre: "Space Grotesk", system-ui, sans-serif;
   --police-texte: "Inter", system-ui, sans-serif;
   --police-mono: "Roboto Mono", ui-monospace, monospace;
 
-  /* Espacement : pas de 0.5rem (8 px) */
-  --pas: 0.5rem;
+  /* Tailles de texte */
+  --taille-12: 0.75rem;
+  --taille-13: 0.8125rem;
+  --taille-14: 0.875rem;
+  --taille-15: 0.9375rem;
+  --taille-16: 1rem;
+  --taille-17: 1.0625rem;
+  --taille-18: 1.125rem;
+  --taille-19: 1.1875rem;
+  --taille-20: 1.25rem;
+  --taille-23: 1.4375rem;
+  --taille-24: 1.5rem;
+  --taille-28: 1.75rem;
+  --taille-32: 2rem;
+  --taille-44: 2.75rem;
+  --taille-56: 3.5rem;
+  --taille-88: 5.5rem;
+
+  /* Espacements : pas de 0.5rem (8 px) */
+  --espace-4: 0.25rem;
+  --espace-8: 0.5rem;
+  --espace-12: 0.75rem;
+  --espace-16: 1rem;
+  --espace-24: 1.5rem;
+  --espace-32: 2rem;
+  --espace-40: 2.5rem;
+  --espace-48: 3rem;
+  --espace-64: 4rem;
+
+  /* Rayons */
+  --rayon-4: 0.25rem;
+  --rayon-8: 0.5rem;
+  --rayon-16: 1rem;
+  --rayon-24: 1.5rem;
 }
 
 /* 2. Bases */
@@ -34,8 +84,8 @@
 body {
   margin: 0;
   font-family: var(--police-texte);
-  color: var(--texte);
-  background-color: var(--surface);
+  color: var(--texte-texte);
+  background-color: var(--fond-papier);
   line-height: 1.6;
 }
 
@@ -48,27 +98,27 @@ video {
 header,
 main,
 footer {
-  padding-inline: calc(var(--pas) * 3);
+  padding-inline: var(--espace-24);
 }
 
 h1,
 h2,
 h3 {
-  margin: 0 0 var(--pas);
+  margin: 0 0 var(--espace-8);
   font-family: var(--police-titre);
   line-height: 1.2;
 }
 
 p {
-  margin: 0 0 calc(var(--pas) * 2);
+  margin: 0 0 var(--espace-16);
 }
 
 a {
-  color: var(--accent);
+  color: var(--accent-rouille-texte);
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-rouille-texte);
   outline-offset: 2px;
 }
 
