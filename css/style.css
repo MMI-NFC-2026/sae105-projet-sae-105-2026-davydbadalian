@@ -1,0 +1,77 @@
+/* ==========================================================
+   VEILLE — feuille de style unique du site
+   Ordre : 1. variables · 2. bases · 3. blocs · 4. utilitaires
+   ========================================================== */
+
+/* 1. Variables — valeurs reprises du guide de style Figma, nommées par rôle */
+:root {
+  /* Palette */
+  --surface: #f3ecdf;          /* Fond/papier */
+  --surface-sombre: #0d0e12;   /* Fond/noir-ecran */
+  --texte: #191712;            /* Texte/texte */
+  --texte-secondaire: #5c574d; /* Texte/texte-secondaire */
+  --texte-clair: #ececea;      /* Fond/blanc-metal, texte sur fond sombre */
+  --bordure: #c7baa3;          /* Fond/sable-fonce */
+  --accent: #8a4322;           /* Accent/rouille-texte, réservé aux liens et boutons */
+  --signal: #c13a34;           /* Accent/rouge-signal, voyant VEILLE */
+
+  /* Polices (fichiers woff2 à ajouter dans /fonts avec @font-face) */
+  --police-titre: "Space Grotesk", system-ui, sans-serif;
+  --police-texte: "Inter", system-ui, sans-serif;
+  --police-mono: "Roboto Mono", ui-monospace, monospace;
+
+  /* Espacement : pas de 0.5rem (8 px) */
+  --pas: 0.5rem;
+}
+
+/* 2. Bases */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police-texte);
+  color: var(--texte);
+  background-color: var(--surface);
+  line-height: 1.6;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+header,
+main,
+footer {
+  padding-inline: calc(var(--pas) * 3);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--pas);
+  font-family: var(--police-titre);
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 calc(var(--pas) * 2);
+}
+
+a {
+  color: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 3. Blocs (BEM) — entete, menu, pied… à écrire à l'étape suivante */
+
+/* 4. Utilitaires */
