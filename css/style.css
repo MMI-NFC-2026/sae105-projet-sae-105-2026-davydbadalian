@@ -33,7 +33,7 @@
   /* Couleurs · Bordure */
   --bordure-carte: #e2dbcf;
 
-  /* Polices (fichiers woff2 à ajouter dans /fonts avec @font-face) */
+  /* Polices (fichiers woff2 dans /fonts, déclarés plus bas avec @font-face) */
   --police-titre: "Space Grotesk", system-ui, sans-serif;
   --police-texte: "Inter", system-ui, sans-serif;
   --police-mono: "Roboto Mono", ui-monospace, monospace;
@@ -75,6 +75,41 @@
 }
 
 /* 2. Bases */
+
+/* Polices locales (Fontsource, sous-ensemble latin) :
+   une police variable par famille, car chacune sert en 3 graisses ou plus */
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-italique.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("/fonts/roboto-mono.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {
