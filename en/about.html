@@ -15,17 +15,23 @@
   <header class="entete">
     <a class="entete__logo" href="/en/" aria-label="VEILLE home">VEILLE</a>
     <a class="entete__langue" href="/fr/a-propos.html" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">FR</a>
-    <button class="entete__menu" type="button" popovertarget="menu" aria-label="Open the menu">☰</button>
+    <button class="entete__menu" type="button" popovertarget="menu" aria-label="Open the menu"><img src="/img/menu.svg" alt="" width="28" height="21"></button>
     <nav class="menu" id="menu" popover aria-label="Main menu">
-      <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close the menu">✕</button>
+      <div class="menu__haut">
+        <a class="entete__logo menu__logo" href="/en/" aria-label="VEILLE home">VEILLE</a>
+        <a class="entete__langue" href="/fr/a-propos.html" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">FR</a>
+        <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close the menu"><img src="/img/fermer.svg" alt="" width="21" height="21"></button>
+      </div>
+      <p class="menu__surtitre">Explore VEILLE</p>
       <ul class="menu__liste">
         <li><a class="menu__lien" href="/en/the-robot.html">The Robot</a></li>
         <li><a class="menu__lien" href="/en/films-videos.html">Films &amp; Videos</a></li>
         <li><a class="menu__lien" href="/en/glossary.html">Glossary</a></li>
-        <li><a class="menu__lien" href="/en/about.html">About</a></li>
+        <li><a class="menu__lien" href="/en/about.html" aria-current="page">About</a></li>
         <li><a class="menu__lien" href="/en/other-projects.html">Other projects</a></li>
         <li><a class="menu__lien" href="/en/contact.html">Contact</a></li>
       </ul>
+      <p class="menu__note">The robot we dreamed of vs the robot we got.</p>
     </nav>
   </header>
 

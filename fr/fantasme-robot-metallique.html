@@ -15,9 +15,14 @@
   <header class="entete">
     <a class="entete__logo" href="/fr/" aria-label="Accueil VEILLE">VEILLE</a>
     <a class="entete__langue" href="/en/dream-metal-robot.html" hreflang="en" lang="en" data-langue="en" aria-label="English version">EN</a>
-    <button class="entete__menu" type="button" popovertarget="menu" aria-label="Ouvrir le menu">☰</button>
+    <button class="entete__menu" type="button" popovertarget="menu" aria-label="Ouvrir le menu"><img src="/img/menu.svg" alt="" width="28" height="21"></button>
     <nav class="menu" id="menu" popover aria-label="Menu principal">
-      <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">✕</button>
+      <div class="menu__haut">
+        <a class="entete__logo menu__logo" href="/fr/" aria-label="Accueil VEILLE">VEILLE</a>
+        <a class="entete__langue" href="/en/dream-metal-robot.html" hreflang="en" lang="en" data-langue="en" aria-label="English version">EN</a>
+        <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="/img/fermer.svg" alt="" width="21" height="21"></button>
+      </div>
+      <p class="menu__surtitre">Explorer VEILLE</p>
       <ul class="menu__liste">
         <li><a class="menu__lien" href="/fr/le-robot.html">Le Robot</a></li>
         <li><a class="menu__lien" href="/fr/films-videos.html">Films &amp; Vidéos</a></li>
@@ -26,6 +31,7 @@
         <li><a class="menu__lien" href="/fr/autres-projets.html">Autres projets</a></li>
         <li><a class="menu__lien" href="/fr/contact.html">Contact</a></li>
       </ul>
+      <p class="menu__note">Le robot rêvé face au robot réel.</p>
     </nav>
   </header>
 

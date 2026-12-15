@@ -15,9 +15,14 @@
   <header class="entete">
     <a class="entete__logo" href="/fr/" aria-label="Accueil VEILLE">VEILLE</a>
     <a class="entete__langue" href="/en/" hreflang="en" lang="en" data-langue="en" aria-label="English version">EN</a>
-    <button class="entete__menu" type="button" popovertarget="menu" aria-label="Ouvrir le menu">☰</button>
+    <button class="entete__menu" type="button" popovertarget="menu" aria-label="Ouvrir le menu"><img src="/img/menu.svg" alt="" width="28" height="21"></button>
     <nav class="menu" id="menu" popover aria-label="Menu principal">
-      <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">✕</button>
+      <div class="menu__haut">
+        <a class="entete__logo menu__logo" href="/fr/" aria-label="Accueil VEILLE">VEILLE</a>
+        <a class="entete__langue" href="/en/" hreflang="en" lang="en" data-langue="en" aria-label="English version">EN</a>
+        <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="/img/fermer.svg" alt="" width="21" height="21"></button>
+      </div>
+      <p class="menu__surtitre">Explorer VEILLE</p>
       <ul class="menu__liste">
         <li><a class="menu__lien" href="/fr/le-robot.html">Le Robot</a></li>
         <li><a class="menu__lien" href="/fr/films-videos.html">Films &amp; Vidéos</a></li>
@@ -26,12 +31,109 @@
         <li><a class="menu__lien" href="/fr/autres-projets.html">Autres projets</a></li>
         <li><a class="menu__lien" href="/fr/contact.html">Contact</a></li>
       </ul>
+      <p class="menu__note">Le robot rêvé face au robot réel.</p>
     </nav>
   </header>
 
   <main>
-    <h1>On avait imaginé un robot à notre image. Il existe, mais il ne pense pas.</h1>
-    <!-- Contenu de la maquette Figma à intégrer ici -->
+    <section class="accroche">
+      <p class="etiquette">Le fantasme — XXe siècle</p>
+      <h1>On avait imaginé un robot à notre image.</h1>
+      <p>Au siècle dernier, on rêvait d'une <abbr title="intelligence artificielle">IA</abbr> avec un corps de métal.</p>
+    </section>
+
+    <section class="accroche">
+      <p class="etiquette">La réalité — <time datetime="2026">2026</time></p>
+      <h2>Il existe, mais il ne pense pas.</h2>
+      <p>Aujourd'hui, des robots pilotés par l'IA existent vraiment, mais ils calculent sans comprendre.</p>
+    </section>
+
+    <section class="introduction">
+      <h2>Introduction</h2>
+      <p>Au XXe siècle, on imaginait l'intelligence artificielle comme un robot : un corps de métal, un visage, une voix.</p>
+      <p>Aujourd'hui, des robots pilotés par l'IA existent vraiment : dans les usines, les entrepôts, les hôpitaux et même nos maisons. Mais ils ne ressemblent pas aux robots des films.</p>
+      <p>Ce site compare le robot rêvé d'hier et le robot piloté par l'IA d'aujourd'hui.</p>
+      <p class="definition"><strong>Futur antérieur</strong> : un futur imaginé dans le passé, qui ne s'est pas réalisé comme prévu.</p>
+      <a class="btn btn--primaire" href="/fr/le-robot.html">Le Robot raconte son histoire</a>
+    </section>
+
+    <section class="visions">
+      <p class="etiquette">Deux visions du robot</p>
+      <h2>La peur ou la confiance</h2>
+      <p>Un film et un livre du XXe siècle montrent deux idées opposées du robot.</p>
+      <ul class="visions__liste">
+        <li class="vision">
+          <p class="etiquette">Film · <time datetime="1984">1984</time></p>
+          <h3 class="vision__titre">Terminator</h3>
+          <ul class="vision__details">
+            <li><span class="vision__critere">Regard sur l'IA</span> <span class="vision__valeur">La peur</span></li>
+            <li><span class="vision__critere">Le robot</span> <span class="vision__valeur">Un ennemi</span></li>
+            <li><span class="vision__critere">Les règles</span> <span class="vision__valeur">Aucune</span></li>
+          </ul>
+        </li>
+        <li class="vision">
+          <p class="etiquette">Livre · <time datetime="1950">1950</time></p>
+          <h3 class="vision__titre">Les Robots</h3>
+          <ul class="vision__details">
+            <li><span class="vision__critere">Regard sur l'IA</span> <span class="vision__valeur">La confiance</span></li>
+            <li><span class="vision__critere">Le robot</span> <span class="vision__valeur">Un serviteur</span></li>
+            <li><span class="vision__critere">Les règles</span> <span class="vision__valeur">Trois lois</span></li>
+          </ul>
+        </li>
+      </ul>
+      <p class="visions__phrase">Ce qui fait peur, ce n'est pas une machine intelligente, c'est une machine sans règles.</p>
+      <div class="visions__conclusion">
+        <p class="etiquette">La réalité — <time datetime="2026">2026</time></p>
+        <p>Aucune des deux visions ne s'est réalisée : l'IA d'aujourd'hui ne pense pas, elle calcule à partir de données.</p>
+      </div>
+    </section>
+
+    <section class="articles">
+      <p class="etiquette">Les 5 articles</p>
+      <h2>Du robot rêvé à l'IA réelle</h2>
+      <ol class="articles__liste">
+        <li>
+          <article class="carte">
+            <p class="etiquette">Futur antérieur</p>
+            <h3 class="carte__titre"><a class="carte__lien" href="/fr/fantasme-robot-metallique.html">Le fantasme du robot métallique</a></h3>
+            <p class="carte__texte">Pendant un siècle, la fiction a donné un corps de métal à l'IA. Que disait ce rêve des peurs de son époque ?</p>
+            <p class="carte__action">Lire l'article <span aria-hidden="true">→</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="carte">
+            <p class="etiquette">Réalité actuelle</p>
+            <h3 class="carte__titre"><a class="carte__lien" href="/fr/robots-pilotes-ia.html">Les robots pilotés par l'IA aujourd'hui</a></h3>
+            <p class="carte__texte">On attendait des androïdes. On a des robots pilotés par l'IA partout, mais spécialisés et sans conscience.</p>
+            <p class="carte__action">Lire l'article <span aria-hidden="true">→</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="carte">
+            <p class="etiquette">Vulgarisation</p>
+            <h3 class="carte__titre"><a class="carte__lien" href="/fr/ia-pilote-robot.html">Comment l'IA pilote un robot</a></h3>
+            <p class="carte__texte">Un robot ne pense pas : il perçoit, calcule et agit. Comment l'IA pilote une machine, avec J.-G. Ganascia.</p>
+            <p class="carte__action">Lire l'article <span aria-hidden="true">→</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="carte">
+            <p class="etiquette">Film</p>
+            <h3 class="carte__titre"><a class="carte__lien" href="/fr/skynet.html">Skynet et la peur de la machine autonome</a></h3>
+            <p class="carte__texte"><time datetime="1984">1984</time> : <cite>Terminator</cite> donne un visage à la peur d'une intelligence militaire hors de contrôle.</p>
+            <p class="carte__action">Lire l'article <span aria-hidden="true">→</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="carte">
+            <p class="etiquette">Livre</p>
+            <h3 class="carte__titre"><a class="carte__lien" href="/fr/trois-lois.html">Les 3 lois à l'épreuve du réel</a></h3>
+            <p class="carte__texte">Asimov a imaginé des robots guidés par trois lois. Ont-elles encore un sens face aux IA d'aujourd'hui ?</p>
+            <p class="carte__action">Lire l'article <span aria-hidden="true">→</span></p>
+          </article>
+        </li>
+      </ol>
+    </section>
   </main>
 
   <footer class="pied">
