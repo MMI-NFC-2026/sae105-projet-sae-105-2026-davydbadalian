@@ -35,9 +35,36 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Rester en contact</h1>
-    <!-- Contenu de la maquette Figma à intégrer ici -->
+  <main class="page">
+    <p class="etiquette">Contact</p>
+    <h1 class="page__titre">Rester en contact</h1>
+    <p>Une question sur le projet, une idée de film ou de livre à ajouter ? Écrivez-moi.</p>
+    <form class="formulaire">
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="nom">Nom</label>
+        <input class="formulaire__saisie" type="text" id="nom" name="nom" placeholder="Votre nom" autocomplete="name" required>
+      </div>
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="email">Email</label>
+        <input class="formulaire__saisie" type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email" required>
+      </div>
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="sujet">Sujet</label>
+        <input class="formulaire__saisie" type="text" id="sujet" name="sujet" placeholder="L'objet de votre message">
+      </div>
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="message">Message</label>
+        <textarea class="formulaire__saisie formulaire__saisie--long" id="message" name="message" rows="5" placeholder="Votre message…" required></textarea>
+      </div>
+      <button class="btn btn--primaire" type="button" popovertarget="demonstration" aria-describedby="aide-envoi">Envoyer <span aria-hidden="true">→</span></button>
+      <p class="formulaire__aide" id="aide-envoi">Formulaire de démonstration : aucun message n'est envoyé.</p>
+    </form>
+
+    <div class="demonstration" id="demonstration" popover>
+      <h2 class="demonstration__titre">Formulaire de démonstration</h2>
+      <p>Ce prototype permet de tester le parcours. Aucun message n'a été envoyé. Pour me contacter, utilisez le <a href="mailto:badalian.davyd@gmail.com">lien e-mail</a>.</p>
+      <button class="demonstration__fermer" type="button" popovertarget="demonstration" popovertargetaction="hide" autofocus>Fermer</button>
+    </div>
   </main>
 
   <footer class="pied">
