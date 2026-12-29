@@ -1,0 +1,369 @@
+/* ==========================================================
+   VEILLE — feuille de style unique du site
+   Ordre : 1. variables · 2. bases · 3. blocs · 4. utilitaires
+   ========================================================== */
+
+/* 1. Variables — noms et valeurs repris des variables Figma */
+:root {
+  /* Couleurs · Fond */
+  --fond-papier: #f3ecdf;
+  --fond-papier-clair: #fbf7ef;
+  --fond-blanc: #ffffff;
+  --fond-blanc-metal: #ececea;
+  --fond-sable: #d8c7a6;
+  --fond-sable-fonce: #c7baa3;
+  --fond-noir-ecran: #0d0e12;
+  --fond-noir-surface: #17181d;
+  --fond-separateur-sombre: #292b30;
+
+  /* Couleurs · Texte */
+  --texte-texte: #191712;
+  --texte-texte-secondaire: #5c574d;
+  --texte-texte-discret: #6b665c;
+
+  /* Couleurs · Accent (rouille-texte : réservé aux liens et boutons) */
+  --accent-rouille-texte: #8a4322;
+  --accent-rouille: #b8592e;
+  --accent-rouge-signal: #c13a34;
+  --accent-rouge-profond: #a1302b;
+  --accent-rouge-clair: #ef6f66;
+  --accent-lien-clair: #e59a7a;
+  --accent-reflet: #ffd1b8;
+
+  /* Couleurs · Bordure */
+  --bordure-carte: #e2dbcf;
+
+  /* Polices (fichiers woff2 dans /fonts, déclarés plus bas avec @font-face) */
+  --police-titre: "Space Grotesk", system-ui, sans-serif;
+  --police-texte: "Inter", system-ui, sans-serif;
+  --police-mono: "Roboto Mono", ui-monospace, monospace;
+
+  /* Tailles de texte */
+  --taille-12: 0.75rem;
+  --taille-13: 0.8125rem;
+  --taille-14: 0.875rem;
+  --taille-15: 0.9375rem;
+  --taille-16: 1rem;
+  --taille-17: 1.0625rem;
+  --taille-18: 1.125rem;
+  --taille-19: 1.1875rem;
+  --taille-20: 1.25rem;
+  --taille-23: 1.4375rem;
+  --taille-24: 1.5rem;
+  --taille-28: 1.75rem;
+  --taille-32: 2rem;
+  --taille-44: 2.75rem;
+  --taille-56: 3.5rem;
+  --taille-88: 5.5rem;
+
+  /* Espacements : pas de 0.5rem (8 px) */
+  --espace-4: 0.25rem;
+  --espace-8: 0.5rem;
+  --espace-12: 0.75rem;
+  --espace-16: 1rem;
+  --espace-24: 1.5rem;
+  --espace-32: 2rem;
+  --espace-40: 2.5rem;
+  --espace-48: 3rem;
+  --espace-64: 4rem;
+
+  /* Rayons */
+  --rayon-4: 4px;
+  --rayon-8: 8px;
+  --rayon-16: 16px;
+  --rayon-24: 24px;
+
+  /* Durée des transitions (150–250 ms) */
+  --duree: 200ms;
+}
+
+/* 2. Bases */
+
+/* Polices locales (Fontsource, sous-ensemble latin) :
+   une police variable par famille, car chacune sert en 3 graisses ou plus */
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-italique.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("/fonts/roboto-mono.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 4.5rem;
+  font-family: var(--police-texte);
+  color: var(--texte-texte);
+  background-color: var(--fond-papier);
+  line-height: 1.6;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+header,
+main,
+footer {
+  padding-inline: var(--espace-24);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--espace-8);
+  font-family: var(--police-titre);
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 var(--espace-16);
+}
+
+a {
+  color: var(--accent-rouille-texte);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-rouille-texte);
+  outline-offset: 2px;
+}
+
+/* 3. Blocs (BEM) */
+
+/* En-tête — toutes les pages ; la barre du haut du menu a la même apparence */
+.entete,
+.menu__haut {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-16);
+  min-height: 4.5rem;
+  padding: 0 var(--espace-16) 0 var(--espace-24);
+  background-color: var(--fond-noir-ecran);
+  border-bottom: 1px solid var(--fond-separateur-sombre);
+}
+
+/* l'en-tête reste en haut quand la page défile */
+.entete {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+}
+
+/* le voyant rouge à gauche de VEILLE : il clignote en continu, comme dans la maquette
+   Code proposé par l’IA (Claude Opus 5.6) : « infinite alternate » n’est pas dans le cours.
+   Prompt : « Pourquoi le voyant ne clignote pas et n’a pas de reflet ? Comment le faire ? » */
+.entete__logo::before,
+.pied__marque::before {
+  content: url("/img/voyant.svg");
+  animation: voyant 800ms infinite alternate;
+}
+
+@keyframes voyant {
+  from { opacity: 0.55; }
+}
+
+/* le logo prend la place libre : la langue et le bouton passent à droite */
+.entete__logo {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--espace-8);
+  min-height: 2.75rem;
+  font-family: var(--police-titre);
+  font-size: var(--taille-17);
+  font-weight: 700;
+  color: var(--fond-blanc-metal);
+  text-decoration: none;
+}
+
+.entete__langue {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  color: var(--fond-blanc-metal);
+  background-color: var(--fond-separateur-sombre);
+  text-decoration: none;
+}
+
+.entete__menu,
+.menu__fermer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+/* sur fond sombre, le focus est clair */
+.entete :focus-visible {
+  outline-color: var(--fond-blanc-metal);
+}
+
+/* Menu (popover) — toutes les pages */
+
+/* la page ne défile pas derrière le menu ouvert */
+html:has(.menu:popover-open) {
+  overflow: hidden;
+}
+
+/* plein écran : on annule la boîte par défaut du popover */
+.menu {
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0 0 var(--espace-32);
+  border: 0;
+  background-color: var(--fond-noir-ecran);
+  color: var(--fond-blanc-metal);
+  /* animation : le menu apparaît en fondu */
+  opacity: 0;
+  transition: var(--duree) allow-discrete;
+}
+
+.menu:popover-open {
+  opacity: 1;
+}
+
+@starting-style {
+  .menu:popover-open {
+    opacity: 0;
+  }
+}
+
+.menu__surtitre {
+  margin: var(--espace-32) var(--espace-24);
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+}
+
+.menu__liste {
+  margin: 0 var(--espace-24);
+  padding: 0;
+  list-style: none;
+}
+
+.menu__lien {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-16);
+  padding: var(--espace-24) 0;
+  border-bottom: 1px solid var(--fond-blanc-metal);
+  font-family: var(--police-titre);
+  font-size: var(--taille-23);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--fond-blanc-metal);
+  text-decoration: none;
+}
+
+/* page courante : un voyant rouge à gauche du lien */
+.menu__lien[aria-current="page"]::before {
+  content: "";
+  flex-shrink: 0;
+  width: 1.375rem;
+  height: 1.375rem;
+  border-radius: 50%;
+  background-color: var(--accent-rouge-signal);
+}
+
+.menu__lien:hover {
+  text-decoration: underline;
+}
+
+.entete__menu:active,
+.menu__fermer:active,
+.menu__lien:active {
+  opacity: 0.7;
+}
+
+.menu__note {
+  margin: var(--espace-64) var(--espace-24) 0;
+  font-size: var(--taille-13);
+}
+
+/* Article — auteur, date et durée de lecture sous le chapeau */
+.infos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-8);
+  margin: 0 0 var(--espace-12);
+  padding: var(--espace-12) 0;
+  border-top: 1px solid var(--bordure-carte);
+  border-bottom: 1px solid var(--bordure-carte);
+  list-style: none;
+  font-family: var(--police-mono);
+  font-size: var(--taille-15);
+  line-height: 1.33;
+  color: var(--texte-texte-secondaire);
+}
+
+.infos__auteur {
+  font-weight: 500;
+  color: var(--texte-texte);
+}
+
+/* Étiquettes — en majuscules comme dans la maquette,
+   mais le texte reste normal dans le HTML */
+.etiquette,
+.menu__surtitre,
+.sources__titre {
+  text-transform: uppercase;
+}
+
+/* Mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+  .menu {
+    transition: none;
+  }
+
+  .entete__logo::before,
+  .pied__marque::before {
+    animation: none;
+  }
+}
+
+/* 4. Utilitaires */
