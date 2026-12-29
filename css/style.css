@@ -68,10 +68,10 @@
   --espace-64: 4rem;
 
   /* Rayons */
-  --rayon-4: 0.25rem;
-  --rayon-8: 0.5rem;
-  --rayon-16: 1rem;
-  --rayon-24: 1.5rem;
+  --rayon-4: 4px;
+  --rayon-8: 8px;
+  --rayon-16: 16px;
+  --rayon-24: 24px;
 
   /* Durée des transitions (150–250 ms) */
   --duree: 200ms;
@@ -121,6 +121,7 @@
 
 body {
   margin: 0;
+  padding-top: 4.5rem;
   font-family: var(--police-texte);
   color: var(--texte-texte);
   background-color: var(--fond-papier);
@@ -174,11 +175,32 @@ a {
   border-bottom: 1px solid var(--fond-separateur-sombre);
 }
 
+/* l'en-tête reste en haut quand la page défile */
+.entete {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+}
+
+/* le voyant rouge à gauche de VEILLE : il clignote en continu, comme dans la maquette
+   Code proposé par l’IA (Claude Opus 5.6) : « infinite alternate » n’est pas dans le cours.
+   Prompt : « Pourquoi le voyant ne clignote pas et n’a pas de reflet ? Comment le faire ? » */
+.entete__logo::before,
+.pied__marque::before {
+  content: url("/img/voyant.svg");
+  animation: voyant 800ms infinite alternate;
+}
+
+@keyframes voyant {
+  from { opacity: 0.55; }
+}
+
 /* le logo prend la place libre : la langue et le bouton passent à droite */
 .entete__logo {
   flex: 1;
   display: flex;
   align-items: center;
+  gap: var(--espace-8);
   min-height: 2.75rem;
   font-family: var(--police-titre);
   font-size: var(--taille-17);
@@ -336,6 +358,11 @@ html:has(.menu:popover-open) {
 @media (prefers-reduced-motion: reduce) {
   .menu {
     transition: none;
+  }
+
+  .entete__logo::before,
+  .pied__marque::before {
+    animation: none;
   }
 }
 
