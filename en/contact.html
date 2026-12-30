@@ -35,9 +35,36 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Stay in touch</h1>
-    <!-- Contenu de la maquette Figma à intégrer ici -->
+  <main class="page">
+    <p class="etiquette">Contact</p>
+    <h1 class="page__titre">Stay in touch</h1>
+    <p>A question about the project, or a film or book you think should be here? Write to me.</p>
+    <form class="formulaire">
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="name">Name</label>
+        <input class="formulaire__saisie" type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+      </div>
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="email">Email</label>
+        <input class="formulaire__saisie" type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      </div>
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="subject">Subject</label>
+        <input class="formulaire__saisie" type="text" id="subject" name="subject" placeholder="What is it about?">
+      </div>
+      <div class="formulaire__champ">
+        <label class="formulaire__label" for="message">Message</label>
+        <textarea class="formulaire__saisie formulaire__saisie--long" id="message" name="message" rows="5" placeholder="Your message…" required></textarea>
+      </div>
+      <button class="btn btn--primaire" type="button" popovertarget="demonstration" aria-describedby="aide-envoi">Send <span aria-hidden="true">→</span></button>
+      <p class="formulaire__aide" id="aide-envoi">Demo form: no message is actually sent.</p>
+    </form>
+
+    <div class="demonstration" id="demonstration" popover>
+      <h2 class="demonstration__titre">Demo form</h2>
+      <p>This prototype lets you test the flow. No message has been sent. To contact me, use the <a href="mailto:badalian.davyd@gmail.com">email link</a>.</p>
+      <button class="demonstration__fermer" type="button" popovertarget="demonstration" popovertargetaction="hide" autofocus>Close</button>
+    </div>
   </main>
 
   <footer class="pied">
