@@ -35,9 +35,78 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Films &amp; Videos</h1>
-    <!-- Contenu de la maquette Figma à intégrer ici -->
+  <main class="page">
+    <p class="etiquette">Secondary content</p>
+    <h1 class="page__titre">Films &amp; Videos</h1>
+
+    <section class="page__bloc bande-annonce">
+      <p class="etiquette">Trailer</p>
+      <a class="bande-annonce__affiche" href="https://www.youtube.com/watch?v=nGrW-OR2uDk">
+        <img class="bande-annonce__image" src="/img/terminator-affiche.webp" alt="The Terminator film poster" width="484" height="741">
+        <img class="bande-annonce__lecture" src="/img/lecture.svg" alt="Watch the trailer" width="20" height="24">
+      </a>
+      <h2 class="bande-annonce__titre"><cite>The Terminator</cite> (<time datetime="1984">1984</time>), James Cameron</h2>
+      <a class="bande-annonce__lien" href="https://www.youtube.com/watch?v=nGrW-OR2uDk">Trailer · English <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="page__bloc films">
+      <p class="etiquette">Gallery</p>
+      <h2 class="films__titre">Related films and series</h2>
+      <ul class="films__liste">
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/metropolis.webp" alt="Golden city with tall towers" width="431" height="243">
+          <p class="etiquette">Android</p>
+          <h3 class="carte__titre"><cite>Metropolis</cite> (<time datetime="1927">1927</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/blade-runner.webp" alt="Dark city with orange lights" width="431" height="243">
+          <p class="etiquette">Android</p>
+          <h3 class="carte__titre"><cite>Blade Runner</cite> (<time datetime="1982">1982</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/skynet.webp" alt="Robot with red eyes and a city" width="431" height="243">
+          <p class="etiquette">Military AI</p>
+          <h3 class="carte__titre"><cite>The Terminator</cite> (<time datetime="1984">1984</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/ghost-in-the-shell.webp" alt="Face drawn with green circuits" width="431" height="243">
+          <p class="etiquette">Conscious AI</p>
+          <h3 class="carte__titre"><cite>Ghost in the Shell</cite> (<time datetime="1995">1995</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/i-robot.webp" alt="White robot standing" width="431" height="243">
+          <p class="etiquette">Asimov's laws</p>
+          <h3 class="carte__titre"><cite>I, Robot</cite> (<time datetime="2004">2004</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/wall-e.webp" alt="Small robot with a plant" width="431" height="324">
+          <p class="etiquette">Friendly robot</p>
+          <h3 class="carte__titre"><cite>WALL-E</cite> (<time datetime="2008">2008</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/ex-machina.webp" alt="Robot face with red eyes" width="431" height="243">
+          <p class="etiquette">Conscious AI</p>
+          <h3 class="carte__titre"><cite>Ex Machina</cite> (<time datetime="2014">2014</time>)</h3>
+        </li>
+        <li class="carte carte--film">
+          <img class="carte__image" src="/img/black-mirror.webp" alt="Line of people in the dark" width="431" height="243">
+          <p class="etiquette">Everyday AI</p>
+          <h3 class="carte__titre"><cite>Black Mirror</cite> (series)</h3>
+        </li>
+      </ul>
+    </section>
+
+    <section class="page__bloc extrait">
+      <p class="etiquette">Book extract</p>
+      <h2 class="extrait__titre"><cite>I, Robot</cite>, Isaac Asimov (<time datetime="1950">1950</time>)</h2>
+      <img class="extrait__image" src="/img/trois-lois.webp" alt="Robot with three glowing balls" width="261" height="348">
+      <figure class="extrait__citation">
+        <blockquote class="extrait__texte">
+          <p>“A robot may not injure a human being…”</p>
+        </blockquote>
+        <figcaption class="extrait__auteur">Isaac Asimov, <cite>I, Robot</cite> (<time datetime="1950">1950</time>)</figcaption>
+      </figure>
+    </section>
   </main>
 
   <footer class="pied">
