@@ -826,6 +826,43 @@ html:has(.menu:popover-open) {
   opacity: 0.7;
 }
 
+/* Fiche du livre de la BU — article 3 */
+.livre {
+  margin-bottom: var(--espace-32);
+}
+
+.livre__image {
+  display: block;
+  border-radius: var(--rayon-4);
+}
+
+.livre__details {
+  margin: var(--espace-24) 0 0;
+  padding: 0;
+  border: 1px solid var(--bordure-carte);
+  border-bottom: 0;
+  list-style: none;
+}
+
+/* une ligne : le critère à gauche, la valeur à droite */
+.livre__details li {
+  display: flex;
+  padding: var(--espace-16);
+  border-bottom: 1px solid var(--bordure-carte);
+}
+
+/* tous les critères ont la même largeur : les valeurs sont alignées */
+.livre__critere {
+  flex: 0 0 8rem;
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  color: var(--accent-rouille-texte);
+}
+
+.livre__valeur {
+  font-size: var(--taille-14);
+}
+
 /* Sources et retour à l'accueil, à la fin des articles */
 .sources {
   padding-top: var(--espace-24);
