@@ -624,6 +624,15 @@ html:has(.menu:popover-open) {
   background-color: var(--accent-rouge-profond);
 }
 
+.btn--secondaire {
+  background-color: var(--accent-rouille-texte);
+  color: var(--fond-papier);
+}
+
+.btn--secondaire:hover {
+  background-color: var(--accent-rouge-profond);
+}
+
 .btn:active {
   opacity: 0.7;
 }
@@ -695,8 +704,10 @@ html:has(.menu:popover-open) {
   margin: 0 0 var(--espace-24);
 }
 
+/* une photo moins large que l'écran est centrée (article 5) */
 .article__image {
   display: block;
+  margin-inline: auto;
   border-radius: var(--rayon-4);
 }
 
@@ -861,6 +872,40 @@ html:has(.menu:popover-open) {
 
 .livre__valeur {
   font-size: var(--taille-14);
+}
+
+/* Lien vers la vision opposée — articles 4 et 5 */
+.contrepoint {
+  margin-bottom: var(--espace-32);
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-carte);
+  border-top: 3px solid var(--accent-rouille);
+  border-radius: var(--rayon-4);
+  background-color: var(--fond-papier-clair);
+}
+
+.contrepoint .etiquette {
+  margin-bottom: var(--espace-8);
+  color: var(--accent-rouille-texte);
+}
+
+.contrepoint__titre {
+  margin-bottom: var(--espace-16);
+  font-size: var(--taille-17);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+/* l'article 5 renvoie vers le film : le bloc est noir, comme les pages du film */
+.contrepoint--film {
+  border: 0;
+  border-top: 3px solid var(--accent-rouge-signal);
+  background-color: var(--fond-noir-ecran);
+  color: var(--fond-blanc-metal);
+}
+
+.contrepoint--film .etiquette {
+  color: var(--accent-rouge-clair);
 }
 
 /* Sources et retour à l'accueil, à la fin des articles */
