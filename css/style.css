@@ -600,8 +600,7 @@ html:has(.menu:popover-open) {
 
 /* Bouton */
 .btn {
-  display: inline-flex;
-  align-items: center;
+  display: inline-block;
   min-height: 2.75rem;
   padding: var(--espace-8) var(--espace-16);
   border: 0;
@@ -648,6 +647,210 @@ html:has(.menu:popover-open) {
   color: var(--texte-texte);
 }
 
+/* Article : la marge est sur chaque partie, pas sur main,
+   car le bandeau et le carrousel vont jusqu'au bord de l'écran */
+.article {
+  padding-inline: 0;
+}
+
+.bandeau {
+  padding: 3.5rem var(--espace-24) var(--espace-40);
+  background-color: var(--fond-noir-ecran);
+  color: var(--fond-blanc-metal);
+}
+
+.bandeau .etiquette {
+  color: var(--accent-rouge-clair);
+}
+
+.bandeau__titre {
+  margin-bottom: 0;
+  font-size: var(--taille-28);
+}
+
+.article__contenu {
+  padding: var(--espace-24) var(--espace-24) 0;
+  font-size: var(--taille-15);
+}
+
+.chapo {
+  font-weight: 500;
+}
+
+.article__figure {
+  margin: 0 0 var(--espace-24);
+}
+
+.article__image {
+  display: block;
+  border-radius: var(--rayon-4);
+}
+
+.article__legende {
+  margin-top: var(--espace-12);
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  line-height: 1.25;
+  color: var(--texte-texte-secondaire);
+}
+
+.article__bloc {
+  margin-bottom: var(--espace-32);
+}
+
+.article__titre {
+  margin-bottom: var(--espace-16);
+  font-size: var(--taille-19);
+  line-height: 1.33;
+}
+
+/* phrase importante, avec un trait rouge à gauche */
+.exergue {
+  margin-bottom: var(--espace-32);
+  padding-left: var(--espace-16);
+  border-left: 3px solid var(--accent-rouge-signal);
+  font-family: var(--police-titre);
+  font-size: var(--taille-19);
+  line-height: 1.33;
+}
+
+/* Frise des inventions — article 1 */
+.frise {
+  padding-left: var(--espace-24);
+}
+
+.frise .etiquette {
+  margin-right: var(--espace-24);
+  padding-top: var(--espace-48);
+  border-top: 1px solid var(--bordure-carte);
+}
+
+.frise__titre {
+  margin: 0 var(--espace-24) var(--espace-16) 0;
+  font-size: var(--taille-23);
+  line-height: 1.5;
+}
+
+/* Carrousel (R112 TD 3) : les cartes sont sur une ligne et défilent avec le doigt,
+   le défilement s'arrête au début d'une carte */
+.carrousel {
+  display: flex;
+  gap: var(--espace-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: scroll;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+/* la carte ne rétrécit pas : on voit le bord de la carte suivante */
+.carte--chronologie {
+  position: relative;
+  flex: 0 0 18.75rem;
+  border: 1px solid var(--bordure-carte);
+  scroll-snap-align: start;
+}
+
+.carte--chronologie .carte__image {
+  display: block;
+}
+
+.carte--chronologie .carte__titre {
+  margin: 0;
+  padding: var(--espace-16);
+  font-family: var(--police-texte);
+  font-size: var(--taille-14);
+  font-weight: 600;
+}
+
+.carte--chronologie .carte__texte {
+  margin: 0;
+  padding: 0 var(--espace-16) var(--espace-24);
+  font-size: var(--taille-13);
+  line-height: 1.25;
+}
+
+/* l'année est posée au milieu, sur le bas de la photo */
+.carte__annee {
+  position: absolute;
+  top: 12.75rem;
+  left: 6.875rem;
+  width: 5rem;
+  margin: 0;
+  border-radius: var(--rayon-4) var(--rayon-4) 0 0;
+  background-color: var(--fond-papier);
+  font-size: var(--taille-14);
+  font-weight: 600;
+  text-align: center;
+}
+
+.carrousel__controles {
+  display: flex;
+  justify-content: center;
+  gap: var(--espace-32);
+  margin: var(--espace-16) var(--espace-24) var(--espace-16) 0;
+}
+
+.carrousel__bouton {
+  min-width: 3.75rem;
+  min-height: 3rem;
+  border: 1px solid var(--accent-rouille-texte);
+  border-radius: var(--rayon-4);
+  background-color: var(--fond-papier);
+  font-size: var(--taille-16);
+  color: var(--accent-rouille-texte);
+  cursor: pointer;
+  transition: var(--duree);
+}
+
+.carrousel__bouton:hover {
+  background-color: var(--fond-papier-clair);
+}
+
+.carrousel__bouton:active {
+  opacity: 0.7;
+}
+
+/* Sources et retour à l'accueil, à la fin des articles */
+.sources {
+  padding-top: var(--espace-24);
+  border-top: 1px solid var(--bordure-carte);
+}
+
+.sources__titre {
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  font-weight: 400;
+  color: var(--texte-texte-discret);
+}
+
+.sources__liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* zones de 44 px de haut, plus faciles à toucher avec le doigt */
+.sources__lien,
+.retour {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-4);
+  min-height: 2.75rem;
+  font-size: var(--taille-13);
+}
+
+.retour {
+  margin-top: var(--espace-16);
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  text-decoration: none;
+}
+
+.retour:hover {
+  text-decoration: underline;
+}
 /* Étiquettes — en majuscules comme dans la maquette,
    mais le texte reste normal dans le HTML */
 .etiquette,
@@ -667,8 +870,13 @@ html:has(.menu:popover-open) {
 /* Mouvement réduit */
 @media (prefers-reduced-motion: reduce) {
   .menu,
-  .btn {
+  .btn,
+  .carrousel__bouton {
     transition: none;
+  }
+
+  .carrousel {
+    scroll-behavior: auto;
   }
 
   .entete__logo::before,
