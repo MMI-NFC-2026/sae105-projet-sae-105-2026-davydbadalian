@@ -325,6 +325,308 @@ html:has(.menu:popover-open) {
   font-size: var(--taille-13);
 }
 
+/* Accueil */
+
+/* les deux grandes images vont d'un bord à l'autre de l'écran :
+   la marge est donc sur chaque section, pas sur main */
+.accueil {
+  padding-inline: 0;
+}
+
+/* le texte est posé sur l'image ; ce qui dépasse de l'image est caché */
+.accroche {
+  position: relative;
+  overflow: hidden;
+  min-height: 24.375rem;
+  padding: var(--espace-40) var(--espace-24) var(--espace-32) 7.5rem;
+  background-color: var(--fond-noir-ecran);
+  color: var(--fond-blanc-metal);
+}
+
+/* la photo est plus large que l'écran : la valeur négative la fait sortir du bord,
+   et overflow: hidden cache ce qui dépasse. Le fichier de la photo n'est pas coupé.
+   Code proposé par l’IA (Claude Opus 5.6) : la valeur négative n’est pas dans le cours.
+   Prompt : « La page ressemble-t-elle à la maquette ? Les robots sont un peu décalés sur le côté. » */
+.accroche__image {
+  position: absolute;
+  top: 0;
+  left: -5.375rem;
+  width: auto;
+  height: 100%;
+  max-width: none;
+}
+
+.accroche__texte {
+  position: relative;
+  font-size: var(--taille-14);
+}
+
+.accroche .etiquette {
+  color: var(--accent-rouge-clair);
+}
+
+/* petit trait sous l'étiquette */
+.accroche .etiquette::after {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 1px;
+  margin-top: var(--espace-12);
+  background-color: var(--accent-rouge-signal);
+}
+
+.accroche__titre {
+  margin-bottom: 5rem;
+  font-size: var(--taille-24);
+}
+
+/* deuxième image : fond clair, robot à droite, texte à gauche */
+.accroche--realite {
+  padding: var(--espace-40) 7.5rem var(--espace-32) var(--espace-24);
+  background-color: var(--fond-papier);
+  color: var(--texte-texte);
+}
+
+.accroche--realite .accroche__image {
+  left: auto;
+  right: -6.875rem;
+}
+
+.accroche--realite .etiquette {
+  color: var(--accent-rouille-texte);
+}
+
+.accroche--realite .etiquette::after {
+  background-color: var(--accent-rouille);
+}
+
+.introduction {
+  padding: var(--espace-48) var(--espace-24) var(--espace-32);
+  font-size: var(--taille-15);
+}
+
+.introduction__titre {
+  margin-bottom: var(--espace-16);
+  font-family: var(--police-mono);
+  font-size: var(--taille-15);
+  font-weight: 400;
+  color: var(--texte-texte-discret);
+}
+
+.definition {
+  margin: var(--espace-32) 0;
+  padding: var(--espace-24);
+  border-left: 3px solid var(--accent-rouge-signal);
+  background-color: color-mix(in srgb, var(--accent-rouge-signal) 5%, transparent);
+  font-size: var(--taille-14);
+}
+
+/* un trait fin sépare les grandes parties */
+.visions,
+.articles {
+  margin-inline: var(--espace-24);
+  padding-block: var(--espace-48);
+  border-top: 1px solid var(--bordure-carte);
+  font-size: var(--taille-15);
+}
+
+.visions__titre,
+.articles__titre {
+  margin-bottom: var(--espace-16);
+  font-size: var(--taille-23);
+}
+
+/* le film et le livre côte à côte, de la même largeur */
+.visions__liste {
+  display: flex;
+  gap: var(--espace-12);
+  margin: 0 0 var(--espace-48);
+  padding: 0;
+  list-style: none;
+}
+
+.vision {
+  flex: 1;
+  padding: var(--espace-24) var(--espace-16);
+  border-top: 3px solid var(--accent-rouge-signal);
+  background-color: var(--fond-noir-ecran);
+  color: var(--fond-blanc-metal);
+}
+
+.vision .etiquette {
+  margin-bottom: var(--espace-12);
+  color: var(--accent-rouge-clair);
+}
+
+.vision--livre {
+  border-top-color: var(--accent-rouille);
+  background-color: var(--fond-papier-clair);
+  color: var(--texte-texte);
+}
+
+.vision--livre .etiquette {
+  color: var(--accent-rouille-texte);
+}
+
+.vision__titre {
+  margin-bottom: var(--espace-16);
+  font-size: var(--taille-20);
+}
+
+.vision__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--taille-14);
+}
+
+/* le critère est au-dessus de sa valeur */
+.vision__critere {
+  display: block;
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  opacity: 0.7;
+}
+
+.visions__phrase,
+.visions__conclusion {
+  margin-bottom: var(--espace-24);
+  padding-left: var(--espace-16);
+  border-left: 3px solid var(--accent-rouge-signal);
+}
+
+.visions__phrase {
+  font-family: var(--police-titre);
+  font-size: var(--taille-19);
+  line-height: 1.35;
+}
+
+.visions__conclusion {
+  margin-bottom: 0;
+  padding-block: var(--espace-16);
+  border-left-color: var(--accent-rouille);
+  font-size: var(--taille-14);
+}
+
+.visions__conclusion .etiquette {
+  margin-bottom: var(--espace-8);
+  color: var(--accent-rouille-texte);
+}
+
+.visions__conclusion p {
+  margin-bottom: 0;
+}
+
+/* pas de numéros devant les cartes */
+.articles__liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Carte d'article : la photo à gauche, le texte à droite */
+.carte--article {
+  position: relative;
+  display: flex;
+  gap: var(--espace-16);
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-carte);
+}
+
+/* le cadre garde la même taille pour toutes les photos et cache ce qui dépasse */
+.carte__cadre {
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  width: 5.8125rem;
+  height: 6.125rem;
+  border-radius: var(--rayon-4);
+  background-color: var(--fond-noir-ecran);
+}
+
+/* le sujet de la photo est à droite : on garde ce côté-là */
+.carte__cadre--droite {
+  justify-content: flex-end;
+}
+
+.carte__cadre .carte__image {
+  width: auto;
+  height: 100%;
+  max-width: none;
+}
+
+.carte__contenu {
+  font-size: var(--taille-13);
+  line-height: 1.25;
+}
+
+.carte__contenu .etiquette,
+.carte__contenu .carte__titre,
+.carte__contenu .carte__texte {
+  margin-bottom: var(--espace-8);
+}
+
+.carte__contenu .carte__titre {
+  font-size: var(--taille-15);
+  line-height: 1.33;
+}
+
+.carte__lien {
+  color: var(--texte-texte);
+  text-decoration: none;
+}
+
+/* le lien du titre couvre toute la carte : on peut toucher la photo ou le texte
+   Code repris de ma SAÉ 105, technique proposée par l’IA (Claude Opus 5.5).
+   Prompt : « comment rendre toute la carte cliquable sans changer le lien du titre ? » */
+.carte__lien::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.carte__lien:hover {
+  text-decoration: underline;
+}
+
+.carte__action {
+  margin-bottom: 0;
+  color: var(--accent-rouille-texte);
+}
+
+/* Bouton */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: var(--espace-8) var(--espace-16);
+  border: 0;
+  border-radius: var(--rayon-4);
+  font-family: var(--police-titre);
+  font-size: var(--taille-14);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--duree);
+}
+
+.btn--primaire {
+  border-bottom: 3px solid var(--accent-rouge-profond);
+  background-color: var(--accent-rouge-signal);
+  color: var(--fond-blanc);
+}
+
+.btn--primaire:hover {
+  background-color: var(--accent-rouge-profond);
+}
+
+.btn:active {
+  opacity: 0.7;
+}
 /* Article — auteur, date et durée de lecture sous le chapeau */
 .infos {
   display: flex;
@@ -350,13 +652,22 @@ html:has(.menu:popover-open) {
    mais le texte reste normal dans le HTML */
 .etiquette,
 .menu__surtitre,
+.introduction__titre,
 .sources__titre {
   text-transform: uppercase;
 }
 
+.etiquette {
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  line-height: 1.25;
+  color: var(--texte-texte-discret);
+}
+
 /* Mouvement réduit */
 @media (prefers-reduced-motion: reduce) {
-  .menu {
+  .menu,
+  .btn {
     transition: none;
   }
 

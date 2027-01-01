@@ -18,4 +18,18 @@ Une entrée chaque fois que tu te sers d’une IA : la date et l’étape, l’
 - **Ce que j'ai modifié :** Claude proposait 4 secondes de clignotement. Moi, j'ai choisi un clignotement permanent.
 - **Ce que j'ai appris :** avec `prefers-reduced-motion`, le voyant ne clignote plus si la personne a réduit les animations sur son appareil.
 
+### 30 décembre 2026 — Mots français dans les pages en anglais
+
+- **Outil :** Claude.
+- **Ma demande :** je voulais les pages en anglais, une par une, comme les pages en français.
+- **Ce que j'ai gardé :** Claude a écrit le HTML des pages en anglais à partir de ma maquette. Il m'a aussi proposé de mettre `lang="fr"` sur les mots français, par exemple `<span lang="fr">Veille</span>`. Dans le cours, j'ai vu `lang` seulement pour toute la page.
+- **Ce que j'ai appris :** on peut mettre des mots d'une autre langue dans une page, en expliquant leur sens, pour que la personne ne soit pas perdue.
+
+### 1er janvier 2027 — Images de l'accueil
+
+- **Outil :** Claude.
+- **Ma demande :** je voulais que les robots soient placés comme dans ma maquette Figma.
+- **Ce que j'ai gardé :** Claude m'a proposé une valeur négative (`left: -5.375rem`) pour faire sortir l'image du bord de l'écran, et `overflow: hidden` pour cacher le reste. La valeur négative n'est pas dans le cours.
+- **Ce que j'ai rejeté :** couper toute l'image.
+
 ## Le journal
