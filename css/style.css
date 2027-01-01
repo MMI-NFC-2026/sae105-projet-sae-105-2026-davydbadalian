@@ -236,7 +236,8 @@ a {
 }
 
 /* sur fond sombre, le focus est clair */
-.entete :focus-visible {
+.entete :focus-visible,
+.pied :focus-visible {
   outline-color: var(--fond-blanc-metal);
 }
 
@@ -865,6 +866,46 @@ html:has(.menu:popover-open) {
   font-size: var(--taille-12);
   line-height: 1.25;
   color: var(--texte-texte-discret);
+}
+
+/* Pied de page — toutes les pages */
+.pied {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-16);
+  margin-top: var(--espace-48);
+  padding-top: var(--espace-32);
+  padding-bottom: var(--espace-32);
+  background-color: var(--fond-noir-ecran);
+  font-size: var(--taille-13);
+  color: var(--fond-blanc-metal);
+}
+
+.pied > * {
+  margin: 0;
+}
+
+.pied__marque {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-8);
+  font-family: var(--police-titre);
+  font-size: var(--taille-14);
+  font-weight: 700;
+}
+
+.pied__slogan {
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+/* l'espace en haut et en bas agrandit la zone à toucher avec le doigt */
+.pied a {
+  padding-top: var(--espace-16);
+  padding-bottom: var(--espace-16);
+  color: var(--accent-lien-clair);
 }
 
 /* Mouvement réduit */

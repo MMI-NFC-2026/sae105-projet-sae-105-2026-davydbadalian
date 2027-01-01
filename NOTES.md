@@ -25,6 +25,7 @@ D’abord tout le HTML page par page.
 12 pages FR et 12 pages EN avec la même structure.
 Le site mémorise la langue choisie.
 Ajout de lang="fr" pour les mots français sur les pages anglaises.
+Dans le pied de page en anglais, il y avait une répétition : la ville était écrite deux fois. J’ai corrigé la phrase : « MMi department in Montbéliard ».
 ## Le CSS
 Un seul fichier CSS pour les versions FR et EN.
 ## L’accessibilité

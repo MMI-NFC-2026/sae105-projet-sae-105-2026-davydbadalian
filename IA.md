@@ -32,4 +32,10 @@ Une entrée chaque fois que tu te sers d’une IA : la date et l’étape, l’
 - **Ce que j'ai gardé :** Claude m'a proposé une valeur négative (`left: -5.375rem`) pour faire sortir l'image du bord de l'écran, et `overflow: hidden` pour cacher le reste. La valeur négative n'est pas dans le cours.
 - **Ce que j'ai rejeté :** couper toute l'image.
 
+### 1er janvier 2027 — Pied de page en anglais
+
+- **Outil :** Claude.
+- **Ma demande :** je voulais remplacer la phrase sur le département MMi dans le pied de page de toutes les autres pages en anglais.
+- **Ce que j'ai gardé :** j'ai vu que la ville était écrite deux fois dans la phrase en anglais. J'ai corrigé la phrase sur la page d'accueil, et Claude l'a remplacée sur les 11 autres pages.
+
 ## Le journal
