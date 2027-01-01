@@ -28,6 +28,7 @@ Ajout de lang="fr" pour les mots français sur les pages anglaises.
 Dans le pied de page en anglais, il y avait une répétition : la ville était écrite deux fois. J’ai corrigé la phrase : « MMi department in Montbéliard ».
 ## Le CSS
 Un seul fichier CSS pour les versions FR et EN.
+Pour l’article 2, l’en-tête est clair dans ma maquette. J’ai ajouté une variante BEM, bandeau--realite, dans le HTML et dans le CSS.
 ## L’accessibilité
 Le texte rouge sur fond noir a été éclairci.
 Le bouton et les liens dans l’en-tête ont une taille minimale de 44 px.

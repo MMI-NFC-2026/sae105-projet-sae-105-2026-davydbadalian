@@ -669,6 +669,19 @@ html:has(.menu:popover-open) {
   font-size: var(--taille-28);
 }
 
+/* articles sur la réalité (2 et 5) : bandeau clair, avec un trait en bas */
+.bandeau--realite {
+  margin-inline: var(--espace-24);
+  padding-inline: 0;
+  border-bottom: 1px solid var(--bordure-carte);
+  background-color: var(--fond-papier);
+  color: var(--texte-texte);
+}
+
+.bandeau--realite .etiquette {
+  color: var(--accent-rouille-texte);
+}
+
 .article__contenu {
   padding: var(--espace-24) var(--espace-24) 0;
   font-size: var(--taille-15);
