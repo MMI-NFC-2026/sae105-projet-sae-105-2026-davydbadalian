@@ -972,11 +972,13 @@ html:has(.menu:popover-open) {
   font-family: var(--police-titre);
 }
 
+/* Le Robot : les photos */
 .page__image {
   display: block;
   margin: var(--espace-24) 0;
 }
 
+/* Le Robot : titre de chaque partie */
 .page__sous-titre {
   margin-bottom: var(--espace-16);
   font-size: var(--taille-19);
@@ -1135,6 +1137,30 @@ html:has(.menu:popover-open) {
 .glossaire__texte {
   margin-bottom: 0;
   font-size: var(--taille-14);
+}
+
+/* À propos */
+
+/* plus d'espace sous le bandeau que dans un article */
+.article__contenu--annexe {
+  padding-top: var(--espace-64);
+}
+
+/* titre de la partie, sans trait au-dessus */
+.page__question {
+  margin: var(--espace-24) 0 var(--espace-16);
+  font-size: var(--taille-19);
+  line-height: 1.33;
+}
+
+/* petit trait au-dessus de la note, en bas de la page */
+.page__note::before {
+  content: "";
+  display: block;
+  width: 2.25rem;
+  height: 1px;
+  margin-bottom: var(--espace-24);
+  background-color: var(--accent-rouille);
 }
 
 /* Sources et retour à l'accueil, à la fin des articles */
