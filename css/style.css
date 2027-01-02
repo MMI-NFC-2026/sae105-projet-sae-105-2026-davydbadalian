@@ -12,6 +12,7 @@
   --fond-blanc-metal: #ececea;
   --fond-sable: #d8c7a6;
   --fond-sable-fonce: #c7baa3;
+  --fond-rouille-clair: #ebd7c6;
   --fond-noir-ecran: #0d0e12;
   --fond-noir-surface: #17181d;
   --fond-separateur-sombre: #292b30;
@@ -138,6 +139,11 @@ header,
 main,
 footer {
   padding-inline: var(--espace-24);
+}
+
+/* les titres de films et de livres restent droits, comme dans la maquette */
+cite {
+  font-style: normal;
 }
 
 h1,
@@ -927,6 +933,142 @@ html:has(.menu:popover-open) {
   color: var(--accent-rouge-clair);
 }
 
+/* Pages secondaires (Films & Vidéos, Glossaire, Contact…) :
+   la même marge sous l'en-tête, le titre avec un trait en dessous */
+.page {
+  padding-top: 3.5rem;
+}
+
+.page > .etiquette {
+  margin-bottom: var(--espace-8);
+  color: var(--accent-rouille-texte);
+}
+
+.page__titre {
+  margin-bottom: var(--espace-48);
+  padding-bottom: var(--espace-40);
+  border-bottom: 1px solid var(--bordure-carte);
+  font-size: var(--taille-28);
+}
+
+.page__bloc {
+  margin-bottom: var(--espace-48);
+}
+
+/* Films & Vidéos : un trait sépare les grandes parties */
+.films,
+.extrait {
+  padding-top: var(--espace-48);
+  border-top: 1px solid var(--bordure-carte);
+}
+
+.bande-annonce__titre,
+.films__titre {
+  margin-bottom: var(--espace-24);
+  font-size: var(--taille-23);
+  line-height: 1.5;
+}
+
+.bande-annonce__titre {
+  margin-bottom: var(--espace-8);
+}
+
+/* le nom du réalisateur va à la ligne, comme dans la maquette */
+.bande-annonce__realisateur {
+  display: block;
+}
+
+/* l'affiche est centrée ; le bouton de lecture est posé dessus */
+.bande-annonce__affiche {
+  display: block;
+  position: relative;
+  width: 11.5rem;
+  margin: 0 auto var(--espace-16);
+}
+
+.bande-annonce__image {
+  display: block;
+}
+
+/* au milieu de l'affiche : (184 - 56) / 2 = 64 px et (282 - 56) / 2 = 113 px */
+.bande-annonce__lecture {
+  position: absolute;
+  top: 113px;
+  left: 64px;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: var(--espace-16);
+  border: 1px solid var(--fond-papier);
+  border-radius: 50%;
+  background-color: var(--fond-noir-ecran);
+}
+
+.films__liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.carte--film {
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-carte);
+}
+
+.carte--film .carte__image {
+  display: block;
+  margin-bottom: var(--espace-12);
+  border-radius: var(--rayon-4);
+}
+
+/* le genre du film reste en minuscules, comme dans la maquette */
+.carte--film .etiquette {
+  margin-bottom: var(--espace-8);
+  color: var(--texte-texte-secondaire);
+  text-transform: none;
+}
+
+.carte--film .carte__titre {
+  font-size: var(--taille-16);
+  line-height: 1.33;
+}
+
+.extrait__titre {
+  margin-bottom: var(--espace-16);
+  font-size: var(--taille-19);
+  line-height: 1.33;
+}
+
+.extrait__image {
+  display: block;
+  width: 15rem;
+  margin-bottom: var(--espace-24);
+}
+
+.extrait__citation,
+.extrait__texte,
+.extrait__texte p {
+  margin: 0;
+}
+
+/* la phrase et l'auteur, chacun sur un fond rouille clair */
+.extrait__texte,
+.extrait__auteur {
+  padding: var(--espace-16);
+  background-color: var(--fond-rouille-clair);
+  font-size: var(--taille-15);
+  line-height: 1.33;
+}
+
+.extrait__texte {
+  margin-bottom: var(--espace-16);
+  font-family: var(--police-titre);
+  font-weight: 700;
+}
+
+.extrait__auteur {
+  font-family: var(--police-mono);
+}
+
 /* Sources et retour à l'accueil, à la fin des articles */
 .sources {
   padding-top: var(--espace-24);
@@ -948,6 +1090,7 @@ html:has(.menu:popover-open) {
 
 /* zones de 44 px de haut, plus faciles à toucher avec le doigt */
 .sources__lien,
+.bande-annonce__lien,
 .retour {
   display: flex;
   align-items: center;
