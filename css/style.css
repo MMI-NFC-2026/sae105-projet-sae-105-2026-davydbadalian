@@ -13,6 +13,7 @@
   --fond-sable: #d8c7a6;
   --fond-sable-fonce: #c7baa3;
   --fond-rouille-clair: #ebd7c6;
+  --fond-rouge-pale: #f1e3d7;
   --fond-noir-ecran: #0d0e12;
   --fond-noir-surface: #17181d;
   --fond-separateur-sombre: #292b30;
@@ -764,6 +765,17 @@ html:has(.menu:popover-open) {
   line-height: 1.33;
 }
 
+/* la dernière phrase du Robot : plus petite, dans un cadre rouge clair */
+.exergue--conclusion {
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-carte);
+  border-left: 3px solid var(--accent-rouge-signal);
+  background-color: var(--fond-rouge-pale);
+  font-family: var(--police-texte);
+  font-size: var(--taille-14);
+  line-height: 1.6;
+}
+
 /* Frise des inventions — article 1 */
 .frise {
   padding-left: var(--espace-24);
@@ -952,10 +964,41 @@ html:has(.menu:popover-open) {
 }
 
 .page__bloc {
-  margin-bottom: var(--espace-48);
+  margin-bottom: var(--espace-32);
+}
+
+/* Le Robot et À propos : la première phrase est dans la police des titres */
+.page__intro {
+  font-family: var(--police-titre);
+}
+
+.page__image {
+  display: block;
+  margin: var(--espace-24) 0;
+}
+
+.page__sous-titre {
+  margin-bottom: var(--espace-16);
+  font-size: var(--taille-19);
+  line-height: 1.33;
+}
+
+/* petit trait au-dessus de chaque partie */
+.page__sous-titre::before {
+  content: "";
+  display: block;
+  width: 2.25rem;
+  height: 1px;
+  margin-bottom: var(--espace-24);
+  background-color: var(--accent-rouille);
 }
 
 /* Films & Vidéos : un trait sépare les grandes parties */
+.bande-annonce,
+.films {
+  margin-bottom: var(--espace-48);
+}
+
 .films,
 .extrait {
   padding-top: var(--espace-48);

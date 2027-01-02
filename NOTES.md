@@ -29,6 +29,9 @@ Dans le pied de page en anglais, il y avait une répétition : la ville était �
 ## Le CSS
 Un seul fichier CSS pour les versions FR et EN.
 Pour l’article 2, l’en-tête est clair dans ma maquette. J’ai ajouté une variante BEM, bandeau--realite, dans le HTML et dans le CSS.
+
+Pour la page Le Robot, j’ai modifié le HTML pendant le travail sur le CSS. Le haut de la page est sombre dans ma maquette. Claude m’a conseillé de mettre l’étiquette et le titre dans une `<div>`, avec le bloc `bandeau` de mes articles. Je n’ai donc pas écrit de nouveau CSS pour ce fond sombre. C’est plus propre que de refaire ce fond séparément dans le CSS.
+
 ## L’accessibilité
 Le texte rouge sur fond noir a été éclairci.
 Le bouton et les liens dans l’en-tête ont une taille minimale de 44 px.

@@ -1,6 +1,7 @@
 # Journal de l’IA
 
 Une entrée chaque fois que tu te sers d’une IA : la date et l’étape, l’outil, ta demande, ce que tu as gardé, modifié ou rejeté, et ce que tu as appris. Si tu n’as utilisé aucune IA, écris-le.
+## Le journal 
 
 ### 15 décembre 2026 — Majuscules des étiquettes
 
@@ -45,4 +46,11 @@ Une entrée chaque fois que tu te sers d’une IA : la date et l’étape, l’
 - **Ce que j'ai gardé :** Claude a proposé la solution et le code : deux `<span>` dans le lien, un pour la capsule et un pour la langue de la page.
 - **Ce que j'ai appris :** avec `<span>` et une classe, je peux donner un style à un seul élément du texte, par exemple seulement « FR ».
 
-## Le journal
+### 2 janvier 2027 — Haut sombre de la page Le Robot
+
+- **Outil :** Claude.
+- **Ma demande :** je voulais le style de la page Le Robot, comme dans ma maquette Figma.
+- **Ce que j'ai gardé :** Claude a proposé de changer un peu le HTML : une `<div class="bandeau">` autour de l'étiquette et du titre. C'est le même bloc que dans mes articles, donc le fond sombre marche sans nouveau CSS.
+- **Ce que j'ai appris :** une `<div>` regroupe plusieurs éléments, et je peux leur donner un seul fond.
+
+
