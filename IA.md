@@ -38,4 +38,11 @@ Une entrée chaque fois que tu te sers d’une IA : la date et l’étape, l’
 - **Ma demande :** je voulais remplacer la phrase sur le département MMi dans le pied de page de toutes les autres pages en anglais.
 - **Ce que j'ai gardé :** j'ai vu que la ville était écrite deux fois dans la phrase en anglais. J'ai corrigé la phrase sur la page d'accueil, et Claude l'a remplacée sur les 11 autres pages.
 
+### 2 janvier 2027 — Sélecteur de langue
+
+- **Outil :** Claude.
+- **Ma demande :** je voulais le sélecteur FR/EN comme dans ma maquette Figma. Je ne savais pas comment le faire.
+- **Ce que j'ai gardé :** Claude a proposé la solution et le code : deux `<span>` dans le lien, un pour la capsule et un pour la langue de la page.
+- **Ce que j'ai appris :** avec `<span>` et une classe, je peux donner un style à un seul élément du texte, par exemple seulement « FR ».
+
 ## Le journal

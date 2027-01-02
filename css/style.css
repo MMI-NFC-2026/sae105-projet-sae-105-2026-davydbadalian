@@ -168,7 +168,7 @@ a {
 .menu__haut {
   display: flex;
   align-items: center;
-  gap: var(--espace-16);
+  gap: var(--espace-8);
   min-height: 4.5rem;
   padding: 0 var(--espace-16) 0 var(--espace-24);
   background-color: var(--fond-noir-ecran);
@@ -209,6 +209,7 @@ a {
   text-decoration: none;
 }
 
+/* le lien mesure 44 px pour le doigt ; la capsule visible est plus étroite */
 .entete__langue {
   display: flex;
   justify-content: center;
@@ -218,8 +219,26 @@ a {
   font-family: var(--police-mono);
   font-size: var(--taille-12);
   color: var(--fond-blanc-metal);
-  background-color: var(--fond-separateur-sombre);
   text-decoration: none;
+}
+
+/* la capsule : FR en haut, EN en bas */
+.entete__choix {
+  display: flex;
+  flex-direction: column;
+  width: 1.8125rem;
+  border-radius: var(--rayon-16);
+  background-color: var(--fond-separateur-sombre);
+  line-height: 1.625rem;
+  text-align: center;
+}
+
+/* la langue de la page */
+.entete__choix-actif {
+  border-radius: var(--rayon-16);
+  background-color: var(--fond-blanc-metal);
+  color: var(--fond-noir-ecran);
+  font-weight: 700;
 }
 
 .entete__menu,
