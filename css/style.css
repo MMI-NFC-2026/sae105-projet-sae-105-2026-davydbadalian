@@ -1112,6 +1112,31 @@ html:has(.menu:popover-open) {
   font-family: var(--police-mono);
 }
 
+/* Glossaire : chaque mot dans un cadre, avec sa définition */
+.glossaire {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.glossaire__terme {
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-carte);
+}
+
+.glossaire__titre {
+  font-family: var(--police-mono);
+  font-size: var(--taille-12);
+  font-weight: 400;
+  line-height: 1.33;
+  color: var(--accent-rouille-texte);
+}
+
+.glossaire__texte {
+  margin-bottom: 0;
+  font-size: var(--taille-14);
+}
+
 /* Sources et retour à l'accueil, à la fin des articles */
 .sources {
   padding-top: var(--espace-24);
